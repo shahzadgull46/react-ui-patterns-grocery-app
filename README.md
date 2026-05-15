@@ -3,7 +3,13 @@
 This document tracks concepts implemented while building features inside my Grocery App project. Every concept was learned through building actual features instead of isolated examples.
 
 ---
+## 🚀 Live Demo
 
+A live version of the project is available below:
+
+👉 https://react-ui-patterns-grocery-app.vercel.app
+
+This deployment showcases the implemented React architecture, UI patterns, and health-based product scoring system in a production-like environment.
 # 🚀 Features Implemented
 
 - Higher Order Components (HOC)
